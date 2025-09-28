@@ -1,5 +1,7 @@
 # Euclid — Landing Page
 
+🔗 **[Live Demo](https://euclid-task.netlify.app/)**  
+
 A static landing page focused on **mobile responsiveness**, **semantic HTML**, and **cross-browser compatibility**.
 
 ## ✨ Features
